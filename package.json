@@ -1,0 +1,11 @@
+{
+  "name": "nasa-aegis",
+  "version": "1.0.0",
+  "description": "AEGIS - Autonomous Exploration for Gathering Increased Science",
+  "private": true,
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install"
+  }
+}
